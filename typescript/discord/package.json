@@ -15,13 +15,13 @@
   "dependencies": {
     "browser-use-sdk": "1.2.0",
     "discord.js": "14.28.1",
-    "express": "5.1.0"
+    "express": "5.3.0"
   },
   "devDependencies": {
-    "@dotenvx/dotenvx": "1.48.4",
-    "@types/node": "24.3.0",
-    "prettier": "3.6.2",
-    "tsx": "4.20.4",
-    "typescript": "5.9.2"
+    "@dotenvx/dotenvx": "1.75.1",
+    "@types/node": "24.19.2",
+    "prettier": "3.10.1",
+    "tsx": "4.23.15",
+    "typescript": "5.9.3"
   }
 }
