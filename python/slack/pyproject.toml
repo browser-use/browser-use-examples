@@ -6,9 +6,9 @@ readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
     "aiohttp>=3.12.15",
-    "browser-use-sdk>=0.0.2",
-    "fastapi>=0.116.1",
-    "pydantic>=2.11.7",
-    "slack-sdk>=3.36.0",
-    "uvicorn>=0.35.0",
+    "browser-use-sdk>=0.3.0",
+    "fastapi>=0.162.5",
+    "pydantic>=2.14.4",
+    "slack-sdk>=3.48.0",
+    "uvicorn>=0.54.0",
 ]
