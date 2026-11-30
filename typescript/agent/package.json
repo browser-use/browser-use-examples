@@ -25,7 +25,7 @@
     "clsx": "^2.1.1",
     "embla-carousel-react": "^8.6.0",
     "harden-react-markdown": "^1.0.4",
-    "katex": "^0.16.22",
+    "katex": "0.18.10",
     "lucide-react": "^0.539.0",
     "next": "15.5.29",
     "react": "19.1.0",
@@ -55,6 +55,7 @@
   },
   "pnpm": {
     "overrides": {
+      "katex": "0.18.10",
       "next>postcss": "8.5.33",
       "refractor>prismjs": "1.30.0"
     }
