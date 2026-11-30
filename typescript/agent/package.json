@@ -55,8 +55,8 @@
   },
   "pnpm": {
     "overrides": {
-      "next>postcss": "^8.5.23",
-      "refractor>prismjs": "^1.30.0"
+      "next>postcss": "8.5.33",
+      "refractor>prismjs": "1.30.0"
     }
   }
 }

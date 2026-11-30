@@ -5,7 +5,7 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
-  next>postcss: ^8.5.23
+  next>postcss: 8.5.33
 
 importers:
 

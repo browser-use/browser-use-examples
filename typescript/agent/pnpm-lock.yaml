@@ -5,8 +5,8 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
-  next>postcss: ^8.5.23
-  refractor>prismjs: ^1.30.0
+  next>postcss: 8.5.33
+  refractor>prismjs: 1.30.0
 
 importers:
 
@@ -14,7 +14,7 @@ importers:
     dependencies:
       '@ai-sdk/react':
         specifier: ^2.0.13
-        version: 2.0.295(react@19.1.0)(zod@4.6.7)
+        version: 2.0.224(react@19.1.0)(zod@4.6.7)
       '@icons-pack/react-simple-icons':
         specifier: ^13.7.0
         version: 13.7.0(react@19.1.0)
@@ -44,7 +44,7 @@ importers:
         version: 1.2.2(@types/react@19.1.10)(react@19.1.0)
       ai:
         specifier: ^5.0.13
-        version: 5.0.292(zod@4.6.7)
+        version: 5.0.222(zod@4.6.7)
       browser-use-sdk:
         specifier: 1.2.0
         version: 1.2.0(react@19.1.0)(zod@4.6.7)
@@ -139,24 +139,24 @@ importers:
 
 packages:
 
-  '@ai-sdk/gateway@2.0.183':
-    resolution: {integrity: sha512-NauHEFW53zcmSJdDMHxoEfCYx45YMiKf0HZMgtUDPPI310RogrUgSVh3uPt0FcyQDlCAI0sOspWlQv4vEmyOMQ==}
+  '@ai-sdk/gateway@2.0.121':
+    resolution: {integrity: sha512-H5m+5rTovokYFVS9Wb+utB/Gjup9taIKxihBzSv+rVNGd2TYHJVk8/ldTMYnughTGNOUQLLI6RB6zimCXoDNzg==}
     engines: {node: '>=18'}
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
 
-  '@ai-sdk/provider-utils@3.0.46':
-    resolution: {integrity: sha512-rR+mVZfYcED05F3f7eTDVg+8SGHHLxDn5Xcp71IpQkQVDFy7brgKBC8pbbi347vT4GJz3kXMSEuf6PXpJC1NFg==}
+  '@ai-sdk/provider-utils@3.0.30':
+    resolution: {integrity: sha512-NCJ9JKow5ENAgEZxzvEvF20thwDiH+hutvzmrUDbloRX0azpJHNst8+7pZIVryYhLM9wgpT5/ShTSjPTFhkxEQ==}
     engines: {node: '>=18'}
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
 
-  '@ai-sdk/provider@2.0.5':
-    resolution: {integrity: sha512-cmG40u10QFEUrYXWYom6Lo6DLR+pND3wWABTTT9Nf7zg9F7BD46KNj+STekndp9Kg5ZAIPA0WxmTI0IwRvKvvQ==}
+  '@ai-sdk/provider@2.0.3':
+    resolution: {integrity: sha512-h88OPkavHTiN9tMn2l5awAznGB0lXzjcLhgR1/rvjB2zlLprsNxbM2tt6OJsHUxduLC3klq0/eqaSf6fX5XVww==}
     engines: {node: '>=18'}
 
-  '@ai-sdk/react@2.0.295':
-    resolution: {integrity: sha512-1EawLoTh27XQ3SNoCX/WhxGfZYt7Xc5uckqtk0Fuk65JYf99/SzkS8qwFjbQovTf2K+ONVWKAJvsaHg2ENT7VQ==}
+  '@ai-sdk/react@2.0.224':
+    resolution: {integrity: sha512-lIBPxhsjFIRowW7nd7F+cIjPol8Ortge1vzMvjVbPV4icoAA/DgtDhgFRVhvkHo1oItrcjPRMNTtX7n2gRqe6w==}
     engines: {node: '>=18'}
     peerDependencies:
       react: ^18 || ~19.0.1 || ~19.1.2 || ^19.2.1
@@ -246,10 +246,6 @@ packages:
   '@eslint/plugin-kit@0.3.5':
     resolution: {integrity: sha512-Z5kJ+wU3oA7MMIqVR9tyZRtjYPr4OC004Q4Rw7pgOKUOKkJfZ3O24nz3WYfGRpMDNmcOi3TwQOmgm7B7Tpii0w==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-
-  '@fastify/busboy@2.1.1':
-    resolution: {integrity: sha512-vBZP4NlzfOlerQTnba4aqZoMhE/a9HY7HRqoOPaETQcSQuWEIyZMHGfVu6w9wGtGK5fED5qRs2DteVCjOH60sA==}
-    engines: {node: '>=14'}
 
   '@floating-ui/core@1.7.3':
     resolution: {integrity: sha512-sGnvb5dmrJaKEZ+LDIpguvdX3bDlEllmv4/ClQ9awcmCZrlx5jQyyMWFM5kBI+EyNOCDDiKk8il0zeuX3Zlg/w==}
@@ -1246,8 +1242,8 @@ packages:
     engines: {node: '>=0.4.0'}
     hasBin: true
 
-  ai@5.0.292:
-    resolution: {integrity: sha512-SXzfGeR+7tuBjRvbJbEzgWmmdLkUYtNOhazAOrEwOpYOiNrCKaoQg38FxqdhDJ9jbGcxgWNEJZsseD5R6JZ06g==}
+  ai@5.0.222:
+    resolution: {integrity: sha512-RdTURjrJXJFMOs7vsojKbeRdoeTSHjQ3VvavR7WHfQZF93enBpl584Un6bh2C86UjcECFPk7JEpCxqNFbh1HmA==}
     engines: {node: '>=18'}
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
@@ -2940,10 +2936,6 @@ packages:
   undici-types@6.21.0:
     resolution: {integrity: sha512-iwDZqg0QAGrg9Rav5H4n0M64c3mkR59cJ6wQp+7C4nI0gsmExaedaYLNO44eT4AtBBwjbTiGPMlt2Md0T9H9JQ==}
 
-  undici@5.29.0:
-    resolution: {integrity: sha512-raqeBD6NQK4SkWhQzeYKd1KmIG6dllBOTt55Rmkt4HtI9mwdWtJljnrXjAFUBLTSN67HWrOIZ3EPF4kjUw80Bg==}
-    engines: {node: '>=14.0'}
-
   unified@11.0.5:
     resolution: {integrity: sha512-xKvGhPWw3k84Qjh8bI3ZeJjqnyadK+GEFtazSfZv/rKeTkTjOJho6mFqh2SM96iIcZokxiOpg78GazTSg8+KHA==}
 
@@ -3066,29 +3058,28 @@ packages:
 
 snapshots:
 
-  '@ai-sdk/gateway@2.0.183(zod@4.6.7)':
+  '@ai-sdk/gateway@2.0.121(zod@4.6.7)':
     dependencies:
-      '@ai-sdk/provider': 2.0.5
-      '@ai-sdk/provider-utils': 3.0.46(zod@4.6.7)
+      '@ai-sdk/provider': 2.0.3
+      '@ai-sdk/provider-utils': 3.0.30(zod@4.6.7)
       '@vercel/oidc': 3.1.0
       zod: 4.6.7
 
-  '@ai-sdk/provider-utils@3.0.46(zod@4.6.7)':
+  '@ai-sdk/provider-utils@3.0.30(zod@4.6.7)':
     dependencies:
-      '@ai-sdk/provider': 2.0.5
+      '@ai-sdk/provider': 2.0.3
       '@standard-schema/spec': 1.1.0
       eventsource-parser: 3.1.1
-      undici: 5.29.0
       zod: 4.6.7
 
-  '@ai-sdk/provider@2.0.5':
+  '@ai-sdk/provider@2.0.3':
     dependencies:
       json-schema: 0.4.0
 
-  '@ai-sdk/react@2.0.295(react@19.1.0)(zod@4.6.7)':
+  '@ai-sdk/react@2.0.224(react@19.1.0)(zod@4.6.7)':
     dependencies:
-      '@ai-sdk/provider-utils': 3.0.46(zod@4.6.7)
-      ai: 5.0.292(zod@4.6.7)
+      '@ai-sdk/provider-utils': 3.0.30(zod@4.6.7)
+      ai: 5.0.222(zod@4.6.7)
       react: 19.1.0
       swr: 2.3.6(react@19.1.0)
       throttleit: 2.1.0
@@ -3191,8 +3182,6 @@ snapshots:
     dependencies:
       '@eslint/core': 0.15.2
       levn: 0.4.1
-
-  '@fastify/busboy@2.1.1': {}
 
   '@floating-ui/core@1.7.3':
     dependencies:
@@ -4038,11 +4027,11 @@ snapshots:
 
   acorn@8.15.0: {}
 
-  ai@5.0.292(zod@4.6.7):
+  ai@5.0.222(zod@4.6.7):
     dependencies:
-      '@ai-sdk/gateway': 2.0.183(zod@4.6.7)
-      '@ai-sdk/provider': 2.0.5
-      '@ai-sdk/provider-utils': 3.0.46(zod@4.6.7)
+      '@ai-sdk/gateway': 2.0.121(zod@4.6.7)
+      '@ai-sdk/provider': 2.0.3
+      '@ai-sdk/provider-utils': 3.0.30(zod@4.6.7)
       '@opentelemetry/api': 1.9.0
       zod: 4.6.7
 
@@ -6258,10 +6247,6 @@ snapshots:
       which-boxed-primitive: 1.1.1
 
   undici-types@6.21.0: {}
-
-  undici@5.29.0:
-    dependencies:
-      '@fastify/busboy': 2.1.1
 
   unified@11.0.5:
     dependencies:
